@@ -17,7 +17,7 @@ function fastifyUrlData (fastify, _options, next) {
 }
 
 module.exports = fp(fastifyUrlData, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/url-data'
 })
 module.exports.default = fastifyUrlData
